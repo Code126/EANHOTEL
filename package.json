@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "mysql2": "^3.27.0"
+  },
+  "name": "eanbot",
+  "version": "1.0.0",
+  "description": "Bot de Discord para EanHotel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning index.js",
+    "configurar": "node --disable-warning=ExperimentalWarning herramientas/configurar.js",
+    "comprobar": "node --disable-warning=ExperimentalWarning herramientas/comprobar.js",
+    "perfil": "node herramientas/perfil.js",
+    "deploy": "node --disable-warning=ExperimentalWarning deploy.js",
+    "test": "node --disable-warning=ExperimentalWarning test/comandos.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

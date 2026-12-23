@@ -1,0 +1,48 @@
+{
+    "token": "",
+    "guildId": "",
+    "color": "#F5A623",
+    "hotel": {
+        "nombre": "EanHotel",
+        "url": "https://eanhotel.lol",
+        "avatarUrl": "https://www.habbo.com/habbo-imaging/avatarimage?figure={look}&size=l&direction=2&head_direction=3&gesture=sml",
+        "placaUrl": "https://images.habbo.com/c_images/album1584/{codigo}.gif"
+    },
+    "mysql": {
+        "activado": false,
+        "host": "127.0.0.1",
+        "port": 3306,
+        "user": "",
+        "password": "",
+        "database": ""
+    },
+    "rcon": {
+        "activado": false,
+        "host": "127.0.0.1",
+        "port": 3001,
+        "secreto": ""
+    },
+    "rangos": {
+        "moderador": 0,
+        "administrador": 0
+    },
+    "monedas": {
+        "duckets": 0,
+        "diamantes": 5
+    },
+    "limites": {
+        "monedasPorComando": 10000
+    },
+    "diario": {
+        "activado": false,
+        "creditos": 100
+    },
+    "presencia": {
+        "cadaSegundos": 60,
+        "streamUrl": "https://www.twitch.tv/search?term=habbo"
+    },
+    "legal": {
+        "terminos": "",
+        "privacidad": ""
+    }
+}
